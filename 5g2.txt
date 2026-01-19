@@ -1,0 +1,6 @@
+/opt/maven
+
+/usr/lib/jvm/java-21-openjdk-amd64
+
+
+10fc446df51748c8bd9bc7c3cff926d5
